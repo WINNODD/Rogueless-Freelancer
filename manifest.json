@@ -1,13 +1,13 @@
 {
 	"id": "WINNODD.EGCheats",
-	"name": "Rogueless Freelancer\n自由人修改器",
+	"name": "Rogueless Freelancer\n自由职业者修改器",
 	"updateCheck": "https://raw.githubusercontent.com/WINNODD/mod-update-checks/refs/heads/main/updater-rogueless-freelancer.json",
 	"description": "Customize your Freelancer campaign! \n定制你自己的自由职业者战役！",
 	"authors": [
 		"WINNODD"
 	],
-	"frameworkVersion": "2.33.25",
-	"version": "2.0.2",
+	"frameworkVersion": "2.33.33",
+	"version": "2.1.0",
 	"options": [
 		{
 			"name": "Prestige levels can be upgraded anytime\n声望等级可以随时升级",
@@ -20,10 +20,12 @@
 		},
 		{
 			"name": "Non-target suspects won't be marked in instinct\n非目标嫌疑人不会被直觉标记",
-			"tooltip": "This option breaks objective related to suspects. But you can remove the related objectives below.\n该选项会破坏嫌疑人相关声望挑战，但你可以在下方移除相关挑战",
+			"tooltip": " ",
 			"type": "checkbox",
 			"contentFolders": [
-				"MarkedLeader"
+				"MarkedLeader",
+				"Prestige/126",
+				"Prestige/130"
 			]
 		},
 		{
@@ -40,6 +42,14 @@
 			"type": "checkbox",
 			"contentFolders": [
 				"EasyMerces"
+			]
+		},
+		{
+			"name": "Merces never halve or reset after failing missions or switching Hardcore\n任务失败或切换硬核模式不会扣钱",
+			"tooltip": " ",
+			"type": "checkbox",
+			"contentFolders": [
+				"Money/Mission"
 			]
 		},
 		{
@@ -73,6 +83,14 @@
 			"type": "checkbox",
 			"contentFolders": [
 				"Exit/Tutorial"
+			]
+		},
+		{
+			"name": "Suspects can be hidden in containers \n嫌疑人可以随意藏尸",
+			"tooltip": " ",
+			"type": "checkbox",
+			"contentFolders": [
+				"Container"
 			]
 		},
 		{
@@ -756,6 +774,14 @@
 			]
 		},
 		{
+			"name": "17 (Only for Miami, other maps will have 16;仅适用迈阿密，其它图还是16)",
+			"group": "Amount of supply crates\n补给箱数量",
+			"type": "select",
+			"contentFolders": [
+				"Stashes/17"
+			]
+		},
+		{
 			"name": "1",
 			"group": "Amount of suppliers\n补给商数量",
 			"type": "select",
@@ -816,18 +842,18 @@
 			]
 		},
 		{
+			"name": "Randomized from 3-5. \n3到5之间随机",
+			"group": "Amount of targets in Territory Takedown \n区域清剿的目标数量",
+			"type": "select",
+			"contentFolders": [
+				"Target/3-5"
+			]
+		},
+		{
 			"name": "Default\n默认数量",
 			"group": "Amount of suspects in Showdown \n决战的嫌疑人数量",
 			"type": "select",
 			"enabledByDefault": true
-		},
-		{
-			"name": "1",
-			"group": "Amount of suspects in Showdown \n决战的嫌疑人数量",
-			"type": "select",
-			"contentFolders": [
-				"Suspect/1"
-			]
 		},
 		{
 			"name": "12",
@@ -835,6 +861,28 @@
 			"type": "select",
 			"contentFolders": [
 				"Suspect/12"
+			]
+		},
+		{
+			"name": "Default\n默认数量",
+			"group": "Non-target kills Merces penalty \n非目标击杀扣钱",
+			"type": "select",
+			"enabledByDefault": true
+		},
+		{
+			"name": "No penalty\n不扣钱",
+			"group": "Non-target kills Merces penalty \n非目标击杀扣钱",
+			"type": "select",
+			"contentFolders": [
+				"Money/KillZero"
+			]
+		},
+		{
+			"name": "Reversed penalty\n原本扣多少就加多少",
+			"group": "Non-target kills Merces penalty \n非目标击杀扣钱",
+			"type": "select",
+			"contentFolders": [
+				"Money/KillReverse"
 			]
 		}
 	]
