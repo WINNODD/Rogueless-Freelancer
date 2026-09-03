@@ -6,8 +6,8 @@
 	"authors": [
 		"WINNODD"
 	],
-	"frameworkVersion": "2.33.33",
-	"version": "2.1.0",
+	"frameworkVersion": "2.33.42",
+	"version": "2.1.1",
 	"options": [
 		{
 			"name": "Prestige levels can be upgraded anytime\n声望等级可以随时升级",
@@ -58,7 +58,8 @@
 			"type": "checkbox",
 			"contentFolders": [
 				"PersistentGear",
-				"SharedItem"
+				"SharedItem",
+				"NoItemLost"
 			]
 		},
 		{
